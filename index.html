@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css"
+        integrity="sha384-xOolHFLEh07PJGoPkLv1IbcEPTNtaed2xpHsD9ESMhqIYd0nLMwNLD69Npy4HI+N" crossorigin="anonymous">
+    <title>Document</title>
+     <style>
+        body {
+            background: #f5f6fa;
+        }
+
+        .spinner {
+            position: fixed;
+            height: 100vh;
+            width: 100%;
+            top: 0;
+            left: 0;
+            text-align: center;
+            align-content: center;
+            background: rgba(255, 255, 255, 0.7);
+
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="card shadow-lg border-0 rounded-4 mb-5">
+                    <div class="card-header bg-primary text-white text-center">
+                        <h4 class="mb-0">Add User</h4>
+                    </div>
+
+                    <div class="card-body p-4">
+                        <form id="userForm">
+
+                            <h5 class="mb-3">Basic Info</h5>
+
+                            <div class="mb-3">
+                                <label>Email</label>
+                                <input type="email" id="email" class="form-control" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label>Username</label>
+                                <input type="text" id="username" class="form-control" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label>Password</label>
+                                <input type="password" id="password" class="form-control" required>
+                            </div>
+
+                            <h5 class="mt-4 mb-3">Name</h5>
+
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <input type="text" id="firstname" class="form-control" placeholder="First Name">
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <input type="text" id="lastname" class="form-control" placeholder="Last Name">
+                                </div>
+                            </div>
+
+                            <h5 class="mt-4 mb-3">Address</h5>
+
+                            <div class="mb-3">
+                                <input type="text" id="city" class="form-control" placeholder="City">
+                            </div>
+
+                            <div class="mb-3">
+                                <input type="text" id="street" class="form-control" placeholder="Street">
+                            </div>
+
+                            <div class="mb-3">
+                                <input type="number" id="number" class="form-control" placeholder="House Number">
+                            </div>
+
+                            <div class="mb-3">
+                                <input type="text" id="zipcode" class="form-control" placeholder="Zip Code">
+                            </div>
+                
+                            <h5 class="mt-4 mb-3">Contact</h5>
+
+                            <div class="mb-3">
+                                <input type="text" id="phone" class="form-control" placeholder="Phone Number">
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100" id="useraddbtn">
+                                Add User
+                            </button>
+                            <button type="button" class="btn btn-primary w-100 d-none" id="userupdatebtn">
+                                Update User
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row" id="Usercontainer"></div>
+    </div>
+    <div class="spinner d-none" id="spinner">
+        <div class="spinner-border" role="status">
+            <span class="sr-only"></span>
+        </div>
+    </div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./assets/js/app.js"></script>
+</body>
+
+</html>
